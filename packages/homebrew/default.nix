@@ -87,7 +87,6 @@
     "snipaste"
     "squirrel-app"
     "syncthing-app"
-    "tabby"
     "thunderbird"
     "tigervnc"
     "libreoffice"
