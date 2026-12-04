@@ -92,5 +92,6 @@
     "thunderbird"
     "tigervnc"
     "libreoffice"
+    "puremac"
   ];
 }
