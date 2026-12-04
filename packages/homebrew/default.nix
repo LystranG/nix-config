@@ -72,7 +72,6 @@
   ];
 
   casks = [
-    "appcleaner"
     "cryptomator"
     "font-hanamin"
     "font-lxgw-wenkai"
