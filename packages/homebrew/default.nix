@@ -19,6 +19,7 @@
     "eza"
     "fastfetch"
     "fd"
+    "ffmpeg"
     "fzf"
     "ghostscript"
     "gnupg"
