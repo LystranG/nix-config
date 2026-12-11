@@ -4,10 +4,15 @@
     "atomicjar/tap"
     "dicklesworthstone/tap"
     "laishulu/homebrew"
+    {
+      name = "rawnly/amber";
+      trusted = true;
+    }
   ];
 
   brews = [
     "ast-grep"
+    "amber-rex"
     "bat"
     "bitwarden-cli"
     "btop"
@@ -25,7 +30,6 @@
     "gnupg"
     "ripgrep-all"
     "helm"
-    "herdr"
     "htop"
     "imagemagick"
     "iproute2mac"
@@ -48,6 +52,7 @@
     "nmap"
     "ouch"
     "pandoc"
+    "worktrunk"
     "pre-commit"
     "rust"
     "rustup"
