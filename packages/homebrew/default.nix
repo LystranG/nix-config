@@ -11,6 +11,7 @@
   ];
 
   brews = [
+    "async-profiler"
     "ast-grep"
     "amber-rex"
     "bat"
