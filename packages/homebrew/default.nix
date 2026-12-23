@@ -55,6 +55,7 @@
     "pandoc"
     "worktrunk"
     "pre-commit"
+    "rclone"
     "rust"
     "rustup"
     "syncthing"
